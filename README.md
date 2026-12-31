@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>《星布谷地》鹤玉的非官方同人桌宠</strong><br>
-  15 个互动动作 · 离线普通话提醒 · 三日天气 · Windows 10 / 11
+  15 个互动动作 · 离线语音提醒 · 三日天气
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jiangbei0624/Heyu-Desktop-Pet/releases/latest">版本与校验值</a>　·　<a href="docs/guide.md">使用指南</a>　·　<a href="docs/development.md">开发与扩展</a>　·　<a href="https://github.com/jiangbei0624/Heyu-Desktop-Pet/issues/new/choose">反馈问题</a>　·　<a href="README.en.md">English</a>
+  <a href="https://github.com/jiangbei0624/Heyu-Desktop-Pet/releases/latest">发行说明</a> · <a href="docs/guide.md">使用指南</a> · <a href="docs/development.md">开发</a> · <a href="https://github.com/jiangbei0624/Heyu-Desktop-Pet/issues/new/choose">反馈</a> · <a href="README.en.md">English</a>
 </p>
 
 <p align="center">
