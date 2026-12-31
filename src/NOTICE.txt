@@ -1,0 +1,42 @@
+雪庭闲记 · 鹤玉 V3.1.10
+
+个人同人桌宠，非官方产品。形象参考用户提供的《星布谷地》鹤玉截图及录屏。
+角色相关权益归各自权利人所有。供个人使用，未附原始录屏、游戏文件或其他桌宠素材。
+画面由鹤玉 V3.1 Blender 骨架及配套动作工程导出，运行时播放带透明通道的动画帧。
+
+Windows 窗口与输入模块沿用本项目早期版本，最初参考 DeepSeek Whale Pet Contributors
+的桌宠程序。保留上游 MIT 许可，见 LICENSE。上游程序的许可不覆盖角色美术。
+https://github.com/chenthreegold/deepseek-whale-pet/tree/332e0a6d2e585d521e886bd4ea0c87e8a8e06c44
+
+水滴点击音效来自 Kenney 的 Interface Sounds（CC0），来源与处理说明见 licenses/Click.txt。
+运行包使用 CPython、Tcl/Tk、Pillow 及 PyInstaller，许可说明见 licenses 文件夹。
+
+提醒界面
+提醒插画使用桌宠自带的鹤玉动作帧。田野、云朵、花草和按钮图标由程序绘制。
+界面字体 Heyu Trial Rounded Bold 为资源圆体 Resource Han Rounded CN Bold v0.990 的字形子集。
+调整了字形覆盖、字体名称和排版表。按 SIL OFL 1.1 分发。字体仅在本进程内加载。
+Copyright 2018–2019 Cyano Hao. Portions copyright Adobe. SIL Open Font License 1.1.
+原始许可和完整版权声明见 licenses/ResourceHanRounded.txt。
+https://github.com/CyanoHao/Resource-Han-Rounded/releases/tag/v0.990
+
+天气与地名
+个人非商业使用。天气数据由 Open-Meteo 提供，在线地名查询由 Open-Meteo 提供，基于 GeoNames。
+保留提供方署名，界面采用中文天气描述、单位换算后的展示和本地绘制的天气图标。
+https://open-meteo.com/    https://open-meteo.com/en/docs    https://open-meteo.com/en/terms
+https://open-meteo.com/en/docs/geocoding-api    https://www.geonames.org/
+CC BY 4.0    https://creativecommons.org/licenses/by/4.0/
+本地城市索引来自 xiangyuecn 的 AreaCity 2025.251231.260403 三级数据（MIT）。
+仅提取部分地名、拼音、所属地区与近似中心点，合并重复地名，舍弃边界数据。许可文本见 licenses/AreaCity.txt。
+https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403
+
+离线语音提醒
+Zipformer CTC Small Chinese INT8 (2025-07-16) by k2-fsa, published by csukuangfj.
+https://huggingface.co/csukuangfj/sherpa-onnx-zipformer-ctc-small-zh-int8-2025-07-16
+https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-zipformer-ctc-small-zh-int8-2025-07-16.tar.bz2
+模型采用 Apache License 2.0，说明见 licenses/Zipformer-CTC.txt，完整许可见 licenses/Sherpa-ONNX.txt。
+本试用包修改了模型的权重精度与计算图顺序，沿用原始词表。推理和静音检测均在本机完成。
+sherpa-onnx 2.0.4 与 C API 结构声明，Apache-2.0。https://github.com/k2-fsa/sherpa-onnx
+ONNX Runtime 1.28.2，MIT。https://github.com/microsoft/onnxruntime
+Silero VAD，MIT。https://github.com/snakers4/silero-vad
+https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx
+有关许可见 licenses 下的 Sherpa-ONNX.txt、ONNXRuntime.txt、ONNXRuntimeNotices.txt 和 SileroVAD.txt。

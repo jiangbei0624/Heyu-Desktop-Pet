@@ -1,0 +1,13 @@
+Zipformer CTC Small Chinese INT8 (2025-07-16)
+Model author: k2-fsa. Published by csukuangfj.
+https://huggingface.co/csukuangfj/sherpa-onnx-zipformer-ctc-small-zh-int8-2025-07-16
+https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-zipformer-ctc-small-zh-int8-2025-07-16.tar.bz2
+Upstream archive SHA-256: 6a71c0cc442ba85ac1455ca23e4561e2a1ef18e55269a184a649d54e9cd0524c
+Licensed under Apache License, Version 2.0. The full license is reproduced in Sherpa-ONNX.txt.
+
+MODIFIED FILE: speech/model.int8.onnx in the Heyu compact desktop build.
+Requantised selected dense MatMulInteger weights, stored three constant matrices using
+standard DequantizeLinear nodes, dropped redundant graph hints and sorted nodes including
+captured subgraph dependencies. The original tokens.txt is unchanged.
+Modified graph SHA-256: 798916501802a1cbe01e3c8b7ed5702c1c72e137049c5ad2c200551e37245a30
+Source file and modification details are in tools/compact_model.py in the build project.

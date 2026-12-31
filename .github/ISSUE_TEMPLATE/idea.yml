@@ -1,0 +1,18 @@
+name: 新动作或功能建议
+description: 描述一个希望鹤玉能帮上忙的具体场景
+title: "[建议] "
+body:
+  - type: textarea
+    id: scene
+    attributes:
+      label: 什么时候会用到
+      placeholder: 例如，专心读书时不想被气泡打断，但希望保留定时提醒。
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 希望鹤玉怎么做
+      description: 如果是新动作，可以描述起势、动作、收尾和触发方式。
+    validations:
+      required: true

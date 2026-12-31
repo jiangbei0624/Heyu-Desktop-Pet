@@ -1,0 +1,21 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+*.hya binary
+*.wav binary
+*.ico binary
+*.ttf binary
+*.png binary
+*.webp binary
+*.gif binary
+src/assets/*.json -text whitespace=cr-at-eol
+src/fonts/*.txt -text whitespace=cr-at-eol
+src/NOTICE.txt -text whitespace=cr-at-eol
+src/LICENSE -text whitespace=cr-at-eol
+src/licenses/*.txt -text -whitespace
+src/assets/** linguist-vendored
+src/fonts/** linguist-vendored
+src/licenses/** linguist-vendored
+src/voice_bindings.py linguist-generated
+docs/** linguist-documentation

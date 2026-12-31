@@ -1,0 +1,45 @@
+# Windows build products and generated content
+/.venv/
+/venv/
+/dist/
+/build/
+/qa/
+/frames/
+/outputs/
+/src/speech/
+/src/actions/
+__pycache__/
+*.py[cod]
+*.spec
+*.egg-info/
+.pytest_cache/
+.coverage*
+.ruff_cache/
+*.zip
+*.exe
+*.log
+*.tmp
+*.bak
+*.blend*
+*.mp4
+*.webm
+# Never publish local state or recordings
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.sqlite*
+*.db*
+pet_state*.json
+weather_v*.json
+voice_v*.json
+memos_v*.json
+*.wav
+!src/sounds/click.wav
+# Editor and desktop metadata
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

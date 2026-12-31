@@ -1,0 +1,15 @@
+桌宠点击音效 · sounds/click.wav
+
+作者  Kenney
+原作  Interface Sounds 1.0，音效 drop_004
+原作页面  https://kenney.nl/assets/interface-sounds
+WAV 来源  Calinou 整理的 Kenney Interface Sounds 音效包
+https://github.com/Calinou/kenney-interface-sounds/blob/4596a49eaf5a533948d49a47467f606bcdea70ff/addons/kenney_interface_sounds/drop_004.wav
+
+许可  Creative Commons CC0 1.0 Universal
+音效包随附声明  https://github.com/Calinou/kenney-interface-sounds/blob/4596a49eaf5a533948d49a47467f606bcdea70ff/LICENSE.txt
+许可说明  https://creativecommons.org/publicdomain/zero/1.0/
+
+本版将原始音效混为单声道，截取前 140 毫秒，经 45 Hz 高通滤波，
+降低增益 11 dB，开头淡入 1.5 毫秒、末尾淡出 21 毫秒。
+输出格式为 44.1 kHz、16 位 PCM WAV，供本地按点击播放。

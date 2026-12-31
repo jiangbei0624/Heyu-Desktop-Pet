@@ -1,0 +1,48 @@
+name: 问题反馈
+description: 报告桌宠运行、显示、语音或提醒问题
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: 请使用虚构的备忘内容复现。请勿附上录音、数据库、完整日志或含个人信息的截图。
+  - type: input
+    id: version
+    attributes:
+      label: 桌宠版本和运行方式
+      placeholder: V3.1.10，Windows 免安装包
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Windows 版本和屏幕缩放
+      placeholder: Windows 11 x64，125%，双屏
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 问题出在哪里
+      options:
+        - 启动、窗口或托盘
+        - 动作、拖动或碰撞
+        - 语音或鼠标侧键
+        - 备忘或到点提醒
+        - 天气
+        - 源码构建或其他
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: 如何复现
+      description: 从打开程序开始，写下最少的操作步骤。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 实际表现和期望结果
+      description: 如果仅偶尔发生，请说明大致频率。
+    validations:
+      required: true

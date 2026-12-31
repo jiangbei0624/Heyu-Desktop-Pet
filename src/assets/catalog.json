@@ -1,0 +1,123 @@
+{
+  "version": "3.1.10",
+  "height": 480,
+  "actions": [
+    {
+      "key": "wave",
+      "title": "挥手问好",
+      "preview": 36,
+      "kind": "pose"
+    },
+    {
+      "key": "curious",
+      "title": "好奇歪头",
+      "preview": 50,
+      "kind": "pose"
+    },
+    {
+      "key": "bow",
+      "title": "拱手作揖",
+      "preview": 49,
+      "kind": "pose"
+    },
+    {
+      "key": "stomp",
+      "title": "气鼓鼓跺脚",
+      "preview": 50,
+      "kind": "pose"
+    },
+    {
+      "key": "stretch",
+      "title": "舒展懒腰",
+      "preview": 68,
+      "kind": "pose"
+    },
+    {
+      "key": "sneakL",
+      "title": "轻轻左挪",
+      "preview": 54,
+      "kind": "step"
+    },
+    {
+      "key": "sneakR",
+      "title": "轻轻右挪",
+      "preview": 54,
+      "kind": "step"
+    },
+    {
+      "key": "hop",
+      "title": "展翅小跳",
+      "preview": 25,
+      "kind": "pose"
+    },
+    {
+      "key": "spin",
+      "title": "花瓣旋舞",
+      "preview": 48,
+      "kind": "pose"
+    },
+    {
+      "key": "chase",
+      "title": "追蝶回身",
+      "preview": 287,
+      "kind": "chase"
+    },
+    {
+      "key": "crane",
+      "title": "放飞纸鹤",
+      "preview": 71,
+      "subject_right": 195,
+      "kind": "pose"
+    },
+    {
+      "key": "heart",
+      "title": "抱心飘起",
+      "preview": 104,
+      "kind": "pose",
+      "after": "heart_out"
+    },
+    {
+      "key": "fan",
+      "title": "羽扇纳凉",
+      "preview": 65,
+      "kind": "pose"
+    },
+    {
+      "key": "tea",
+      "title": "悬脚喝茶",
+      "preview": 136,
+      "kind": "pose",
+      "after": "tea_out"
+    },
+    {
+      "key": "sleep",
+      "title": "变枕入梦",
+      "preview": 184,
+      "kind": "pose",
+      "after": "wake",
+      "loop_from": 132,
+      "wake_blend": {"key": "stir", "stride": 3, "length": 6}
+    }
+  ],
+  "support": [
+    "idle",
+    "carry",
+    "land",
+    "heart_out",
+    "tea_out",
+    "wake",
+    "stir",
+    "turn",
+    "turnrise",
+    "panic",
+    "settle",
+    "stunned",
+    "orbit",
+    "seatin",
+    "situp",
+    "situpL"
+  ],
+  "variants": {
+    "chase": "chaseL"
+  }
+}
